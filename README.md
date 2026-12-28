@@ -9,7 +9,7 @@ Lire les mesures d'accéléromètre du fichier CSV et détecter les freinages vi
 - Les valeurs supérieures ou égales à -2.5 m/s² ne sont pas retenues.
 
 ## Contenu
-- `main.py` : le programme Python.
+- `src/safety-physics.py` : le programme Python.
 - `data/accelerometer_data.csv` : les données d'exemple.
 - `output/daily_score.json` : le résultat produit par le programme.
 
@@ -19,7 +19,7 @@ Aucune bibliothèque externe n'est nécessaire. Python 3 suffit.
 Depuis la racine, lancer :
 
 ```bash
-python3 main.py
+python3 src/safety-physics.py
 ```
 
 Le programme lit le CSV, détecte les freinages, puis crée/met à jour
